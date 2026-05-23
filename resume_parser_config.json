@@ -1,0 +1,35 @@
+{
+  "section_aliases": {
+    "INTRODUCTION": "introduction",
+    "SUMMARY": "introduction",
+    "PROFESSIONAL SUMMARY": "introduction",
+    "EDUCATION": "education",
+    "SKILLS": "skills",
+    "CORE SKILLS": "skills",
+    "TECHNICAL SKILLS": "skills",
+    "CORE COMPETENCIES": "skills",
+    "TECH STACK": "skills",
+    "PROFESSIONAL EXPERIENCE": "experience",
+    "EXPERIENCE": "experience",
+    "WORK EXPERIENCE": "experience",
+    "EMPLOYMENT HISTORY": "experience",
+    "PROJECTS": "projects",
+    "PERSONAL PROJECTS": "projects",
+    "CERTIFICATIONS": "certifications"
+  },
+  "skill_parsing": {
+    "label_delimiters": [
+      ":"
+    ],
+    "allow_unlabeled_lines": true,
+    "synthetic_label_prefix": "skills_line"
+  },
+  "experience_parsing": {
+    "header_separators": [
+      "|"
+    ],
+    "header_regexes": [],
+    "company_part_index": 1,
+    "fallback_company_part_index": 0
+  }
+}
